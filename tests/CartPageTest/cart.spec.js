@@ -23,7 +23,7 @@ test.describe("Cart Module @regression", () => {
     cartPage,
   }) => {
     await inventoryPage.addMultipleProducts([
-      "Sauce Labs Backpack",
+      "School Backpack",
       "Sauce Labs Bike Light",
     ]);
 
