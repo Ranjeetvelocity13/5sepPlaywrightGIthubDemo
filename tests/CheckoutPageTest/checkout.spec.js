@@ -3,7 +3,7 @@ import checkoutData from "../../test-data/checkout/checkoutData.json" with { typ
 import { TITLES, MESSAGES } from "../../utils/constants/constants.js";
 import dataGenerator from "../../utils/data/dataGenerator.js";
 
-test.describe("Checkout Module @regression", () => {
+test.describe("Conflict Test Demo", () => {
   // Log in and add a product before every checkout test
   test.beforeEach(async ({ loggedInPage, inventoryPage, cartPage }) => {
     void loggedInPage;
